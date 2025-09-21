@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="JoystickView">
+        <attr name="baseRadius" format="dimension" />
+        <attr name="hatRadius" format="dimension" />
+        <attr name="baseColor" format="color" />
+        <attr name="hatColor" format="color" />
+    </declare-styleable>
+</resources>
